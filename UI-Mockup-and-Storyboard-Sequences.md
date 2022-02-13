@@ -1,4 +1,6 @@
-![User Interface Mockups](https://user-images.githubusercontent.com/71724218/153740666-4c7fefb6-cd3c-49b2-b8ac-f1bdf25ec64a.png "UI")
+
+![User Interface Mockups (3)](https://user-images.githubusercontent.com/71724218/153740880-bc90ec2b-e233-42e3-a340-ec31431c4a68.png)
+
 
   1. On the first page, we have three buttons for the user to choose from. The local user doesn't need the scan function to log in(note this case only happens when the user has already logged in once on this device). Otherwise, the user will click the foreign player and scan his or her QR code. When the owner button is clicked, he or she will be directed to the scanning page and log in via the special username and password.
 
