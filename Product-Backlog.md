@@ -1,11 +1,17 @@
 Size and Risk level
 
 US 01.01.01: size-high    risk-high     !!!half-way checkpoint
+
 US 01.02.01: size-low     risk-high     !!!half-way checkpoint
+
 US 01.03.01: size-low     risk-high     !!!half-way checkpoint
+
 US 01.04.01: size-low     risk-medium   !!!half-way checkpoint
+
 US 01.05.01: size-low     risk-medium   !!!half-way checkpoint
+
 US 01.06.01: size-low     risk-medium   !!!half-way checkpoint
+
 US 01.07.01: size-high    risk-medium
 
 US 02.01.01: size-high    risk-high     !!!half-way checkpoint
