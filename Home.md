@@ -13,7 +13,7 @@
 
 # Project links
 ### Part 1 - Team
-* [Team Members](temp)
+* [Team Members](https://github.com/CMPUT301W22T14/QRHunt/blob/main/doc/team.txt)
 
 ### Part 2 - Preparation
 * [Product Backlog](temp)
