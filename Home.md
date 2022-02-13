@@ -16,9 +16,9 @@
 * [Team Members](https://github.com/CMPUT301W22T14/QRHunt/blob/main/doc/team.txt)
 
 ### Part 2 - Preparation
-* [Product Backlog](temp)
-* [UI Mockup and Storyboard Sequences](temp)
-* [Object-Oriented Analysis](temp)
+* [Product Backlog](https://github.com/CMPUT301W22T14/QRHunt/wiki/Product-Backlog)
+* [UI Mockup and Storyboard Sequences](https://github.com/CMPUT301W22T14/QRHunt/wiki/UI-Mockup-and-Storyboard-Sequences)
+* [Object-Oriented Analysis](https://github.com/CMPUT301W22T14/QRHunt/wiki/Object-Oriented-Analysis)
 
 ### Part 3 - Halfway Checkpoint
 * To be added
