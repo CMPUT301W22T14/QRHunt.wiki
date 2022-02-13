@@ -1,4 +1,6 @@
-Size and Risk level
+* [Link to Projects](https://github.com/CMPUT301W22T14/QRHunt/projects/2)
+
+## Size and Risk level(Text Version)
 
 US 01.01.01: size-high    risk-high     !!!half-way checkpoint
 
