@@ -1,4 +1,4 @@
-### * [Link to Projects](https://github.com/CMPUT301W22T14/QRHunt/projects/2)
+### [Link to Projects](https://github.com/CMPUT301W22T14/QRHunt/projects/2)
 
 ### Size and Risk level(Text Version)
 
