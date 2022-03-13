@@ -21,7 +21,8 @@
 * [Object-Oriented Analysis](https://github.com/CMPUT301W22T14/QRHunt/wiki/Object-Oriented-Analysis)
 
 ### Part 3 - Halfway Checkpoint
-* To be added
+* [Object-Oriented Design]()
+
 
 ### Part 4 - Final Checkpoint
 * To be added
