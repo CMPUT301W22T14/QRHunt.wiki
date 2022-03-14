@@ -21,6 +21,7 @@
 * [Object-Oriented Analysis](https://github.com/CMPUT301W22T14/QRHunt/wiki/Object-Oriented-Analysis)
 
 ### Part 3 - Halfway Checkpoint
+* Addressing Part 2 feedback
 * [Object-Oriented Design](https://github.com/CMPUT301W22T14/QRHunt/wiki/Object-Oriented-Design)
 * [JavaDoc](https://github.com/CMPUT301W22T14/QRHunt/tree/main/doc/javadoc) (QRHunt/doc/javadoc/)
 
