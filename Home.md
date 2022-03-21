@@ -23,7 +23,7 @@
 ### Part 3 - Halfway Checkpoint
 * [Addressing Part 2 feedback](https://github.com/CMPUT301W22T14/QRHunt/wiki/Addressing-Part2-Feedback)
 * [Object-Oriented Design](https://github.com/CMPUT301W22T14/QRHunt/wiki/Object-Oriented-Design)
-* [JavaDoc](https://github.com/CMPUT301W22T14/QRHunt/tree/e429963bbae717539dda1c7bf4cc3c8046fc860e/doc/javadoc) 
+* [JavaDoc](https://github.com/CMPUT301W22T14/QRHunt/tree/main/app/build/outputs/javadoc) 
 * [UI Mockup and Storyboard Sequences(Revisioned)](https://github.com/CMPUT301W22T14/QRHunt/wiki/UI-Mockup-and-Storyboard-Sequences-Revisioned)
 
 ### Part 4 - Final Checkpoint
