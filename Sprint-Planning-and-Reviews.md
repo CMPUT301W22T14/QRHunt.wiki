@@ -8,7 +8,7 @@
 |                        |                |                                                              | **Part 1 Done**                                              |
 |                        |                |                                                              |                                                              |
 | **Part 2**             |                |                                                              |                                                              |
-| 2.6 / zoom / 4-hour    | Yufei          | -                                                            | **1. **Doing CRC (Lucidchart)    **2. **Doing Layout draft (drawing) |
+| 2.6 / zoom / 4-hour    | Yufei          | -                                                            | **1. ** Doing CRC (Lucidchart)    **2. ** Doing Layout draft (drawing) |
 |                        | Eden           | -                                                            | "                                                            |
 |                        | Hieu           | -                                                            | "                                                            |
 |                        | Menghan        | -                                                            | "                                                            |
