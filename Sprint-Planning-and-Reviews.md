@@ -8,17 +8,17 @@
 |                        |                |                                                              | **Part 1 Done**                                              |
 |                        |                |                                                              |                                                              |
 | **Part 2**             |                |                                                              |                                                              |
-| 2.6 / zoom / 4-hour    | Yufei          | -                                                            | **1. ** Doing CRC (Lucidchart)    **2. ** Doing Layout draft (drawing) |
+| 2.6 / zoom / 4-hour    | Yufei          | -                                                            | 1. Doing CRC (Lucidchart)    2.  Doing Layout draft (drawing) |
 |                        | Eden           | -                                                            | "                                                            |
 |                        | Hieu           | -                                                            | "                                                            |
 |                        | Menghan        | -                                                            | "                                                            |
 |                        | Jason          | -                                                            | "                                                            |
-| 2.7 / zoom / 3-hour    | Yufei          | -                                                            | **1. **Doing User Interface Mockup (Balsamiq)    **2. **Writing Storyboard Sequence (Google doc)   **3. ** Product Backlog Draft |
+| 2.7 / zoom / 3-hour    | Yufei          | -                                                            | 1. Doing User Interface Mockup (Balsamiq)    2. Writing Storyboard Sequence (Google doc)   3. Product Backlog Draft |
 |                        | Eden           | -                                                            | "                                                            |
 |                        | Hieu           | -                                                            | "                                                            |
 |                        | Menghan        | -                                                            | "                                                            |
 |                        | Jason          | -                                                            | "                                                            |
-| 2.11 / zoom / 1.5-hour | Yufei          | -                                                            | **1. ** Continue on CRC    **2. ** Add comments to User Interface Mockup    **3. ** Product Backlog |
+| 2.11 / zoom / 1.5-hour | Yufei          | -                                                            | 1.  Continue on CRC    2. Add comments to User Interface Mockup    **3. ** Product Backlog |
 |                        | Eden           | -                                                            | "                                                            |
 |                        | Menghan        | -                                                            | "                                                            |
 |                        | Jason          | -                                                            | "                                                            |
