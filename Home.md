@@ -27,4 +27,5 @@
 * [UI Mockup and Storyboard Sequences(Revisioned)](https://github.com/CMPUT301W22T14/QRHunt/wiki/UI-Mockup-and-Storyboard-Sequences-Revisioned)
 
 ### Part 4 - Final Checkpoint
-* To be added
+* [Addressing Part 3 feedback]()
+* [Sprint Planning and Reviews](https://github.com/CMPUT301W22T14/QRHunt/wiki/Sprint-Planning-and-Reviews)
