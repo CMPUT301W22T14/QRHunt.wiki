@@ -18,7 +18,7 @@
 |                        | Hieu           | -                                                            | "                                                            |
 |                        | Menghan        | -                                                            | "                                                            |
 |                        | Jason          | -                                                            | "                                                            |
-| 2.11 / zoom / 1.5-hour | Yufei          | -                                                            | 1.  Continue on CRC    2. Add comments to User Interface Mockup    **3. ** Product Backlog |
+| 2.11 / zoom / 1.5-hour | Yufei          | -                                                            | 1.  Continue on CRC    2. Add comments to User Interface Mockup    3.  Product Backlog |
 |                        | Eden           | -                                                            | "                                                            |
 |                        | Menghan        | -                                                            | "                                                            |
 |                        | Jason          | -                                                            | "                                                            |
