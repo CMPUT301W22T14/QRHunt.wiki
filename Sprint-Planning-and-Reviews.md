@@ -87,6 +87,11 @@
 |                        | Menghan        | finish planning                                              | Try to write search nearby feature                           |
 |                        | Hieu           | Part Map feature                                             | Try to write search nearby feature                           |
 | 4.1 / chat             | Yufei          | Map applied                                                  | -                                                            |
-| 4.2 / Rutherford       | Yufei          | Finish search by geolocation, owner activity, map feature, Fail to add capture image | Apply Foreign login. Neaten product backlog                 |
-|                        | Eden           | Finish owner Activity, Map feature                           | Modify UML, walk the dog                                                   |
-|                        | Menghan        | -                                                            | Collect Sprint planning and reviews                          |
+| 4.2 / Rutherford       | Yufei          | Finish search by geolocation, owner activity, map feature, Fail to add capture image | Apply Foreign login. Neaten product backlog, writing comment QRCode feature                  |
+|                        | Eden           | Finish owner Activity, Map feature                           | Writing test cases, debug, walk the dog                                                   |
+|                        | Menghan        | -                                                            | Collect Sprint planning and reviews, update UML, update Wiki                          |
+| 4.4 / chat       | Yufei          | finish planning | prepare demo                  |
+|                        | Eden           | finish planning                           | prepare demo                                                   |
+|                        | Menghan        | finish planning                                                            | prepare demo                          |
+|                        | Hieu        | finish planning                                                            | prepare demo                          |
+|                        |         |                                                             | **Part 4 Done**                          |
