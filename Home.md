@@ -29,3 +29,4 @@
 ### Part 4 - Final Checkpoint
 * [Addressing Part 3 feedback]()
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W22T14/QRHunt/wiki/Sprint-Planning-and-Reviews)
+* [Object-Oriented Design (Final)](https://github.com/CMPUT301W22T14/QRHunt/wiki/Object-Oriented-Design-(Final))
