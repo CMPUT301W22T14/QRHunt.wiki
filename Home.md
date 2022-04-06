@@ -31,5 +31,5 @@
 * [Addressing Part 3 feedback](https://github.com/CMPUT301W22T14/QRHunt/wiki/Addressing-Part3-Feedback)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W22T14/QRHunt/wiki/Sprint-Planning-and-Reviews)
 * [Object-Oriented Design (Final)](https://github.com/CMPUT301W22T14/QRHunt/wiki/Object-Oriented-Design-(Final))
-* [JavaDoc](https://github.com/CMPUT301W22T14/QRHunt/tree/backup/app/build/outputs)
+* [JavaDoc(in the backup branch)](https://github.com/CMPUT301W22T14/QRHunt/tree/backup/app/build/outputs)
 * [UI Mockup and Storyboard Sequences (Final)](https://github.com/CMPUT301W22T14/QRHunt/wiki/UI-Mockup-and-Storyboard-Sequences-FinalEdition)
